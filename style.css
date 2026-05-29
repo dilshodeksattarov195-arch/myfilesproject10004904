@@ -1,0 +1,10 @@
+body { background: #247eef; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 40px; display: flex; }
+.block-sms-0 { color: #a74bf5; font-size: 16px; margin-bottom: 5px; }
+.block-email-1 { color: #bce3f9; font-size: 20px; margin-bottom: 5px; }
+.block-auth-2 { color: #95210f; font-size: 19px; margin-bottom: 5px; }
+.block-shipping-3 { color: #e32e1f; font-size: 15px; margin-bottom: 5px; }
+.block-sms-4 { color: #8b2ebd; font-size: 21px; margin-bottom: 5px; }
+.block-invoice-5 { color: #bbeca5; font-size: 15px; margin-bottom: 5px; }
+.block-helper-6 { color: #f7a2cb; font-size: 13px; margin-bottom: 5px; }
+.block-session-7 { color: #9cb4bb; font-size: 18px; margin-bottom: 5px; }
