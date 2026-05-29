@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggercender",
+        "uuid": 12515008,
+        "checksum": "m9w7m"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
